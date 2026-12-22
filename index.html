@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Oriel | Buildings that respond to the people inside them</title>
+  <meta name="description" content="Oriel is a concept platform that lets offices, campuses and public buildings adjust light, heat and air to the people using them, instead of running on a timer.">
+  <meta name="theme-color" content="#12132a">
+  <link rel="canonical" href="https://compass-startup.vercel.app/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Oriel">
+  <meta property="og:title" content="Oriel | Building what comes next">
+  <meta property="og:description" content="Software that lets a building respond to the people inside it. A portfolio concept by Compass Digital.">
+  <meta property="og:url" content="https://compass-startup.vercel.app/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1496568816309-51d7c20e3b21?fm=jpg&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=630">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A city seen from above at dusk">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Oriel | Building what comes next">
+  <meta name="twitter:description" content="Software that lets a building respond to the people inside it. A portfolio concept by Compass Digital.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1496568816309-51d7c20e3b21?fm=jpg&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=630">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312132a'/%3E%3Cpath d='M3 11h6l4 10h6l4-10h6' fill='none' stroke='%23ffb648' stroke-width='3'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..800&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" integrity="sha384-tKsJDT6PlUI0pSBt9/sBKJluKgA19/a6mBrDsZaXotLB4ZYfMGM6xt6/WgGpYhTm" crossorigin="anonymous"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar" data-bar="photo">
+    <a class="brand" href="#top" aria-label="Oriel, back to top">
+      <svg viewBox="0 0 40 20" aria-hidden="true"><path d="M1 4h9l6 12h8l6-12h9"/></svg>
+      <span>Oriel</span>
+    </a>
+    <p class="clock" aria-hidden="true"><span class="clock-time">19:40</span> <span class="clock-word">Dusk</span></p>
+    <nav class="links" aria-label="Main">
+      <a href="#vision">Vision</a>
+      <a href="#platform">Platform</a>
+      <a href="#how">How it works</a>
+      <a href="#approach">Approach</a>
+      <a href="#start">Contact</a>
+    </nav>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </header>
+
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <button class="menu-close" type="button">Close</button>
+    <nav aria-label="Mobile">
+      <a href="#vision">Vision</a>
+      <a href="#platform">Platform</a>
+      <a href="#how">How it works</a>
+      <a href="#approach">Approach</a>
+      <a href="#start">Contact</a>
+    </nav>
+    <p>Software that lets a building respond to the people inside it.</p>
+  </div>
+
+  <main id="main">
+
+    <!-- 19:40, dusk -->
+    <section class="hero" id="top" data-hour="19.67" data-tone="photo" aria-labelledby="hero-title">
+      <div class="hero-photo">
+        <picture>
+          <source media="(max-width: 700px) and (orientation: portrait)" srcset="https://images.unsplash.com/photo-1496568816309-51d7c20e3b21?auto=format&amp;fit=crop&amp;q=68&amp;ar=9:16&amp;crop=focalpoint&amp;fp-x=.56&amp;fp-y=.6&amp;w=480 480w, https://images.unsplash.com/photo-1496568816309-51d7c20e3b21?auto=format&amp;fit=crop&amp;q=68&amp;ar=9:16&amp;crop=focalpoint&amp;fp-x=.56&amp;fp-y=.6&amp;w=800 800w, https://images.unsplash.com/photo-1496568816309-51d7c20e3b21?auto=format&amp;fit=crop&amp;q=68&amp;ar=9:16&amp;crop=focalpoint&amp;fp-x=.56&amp;fp-y=.6&amp;w=1080 1080w" sizes="100vw">
+          <img src="https://images.unsplash.com/photo-1496568816309-51d7c20e3b21?auto=format&amp;fit=crop&amp;q=68&amp;w=1600" srcset="https://images.unsplash.com/photo-1496568816309-51d7c20e3b21?auto=format&amp;fit=crop&amp;q=68&amp;w=640 640w, https://images.unsplash.com/photo-1496568816309-51d7c20e3b21?auto=format&amp;fit=crop&amp;q=68&amp;w=1080 1080w, https://images.unsplash.com/photo-1496568816309-51d7c20e3b21?auto=format&amp;fit=crop&amp;q=68&amp;w=1600 1600w, https://images.unsplash.com/photo-1496568816309-51d7c20e3b21?auto=format&amp;fit=crop&amp;q=68&amp;w=2400 2400w" sizes="100vw" width="2400" height="1350" alt="A city seen from above at dusk, its towers and roads lit amber under a violet sky" fetchpriority="high" decoding="async">
+        </picture>
+      </div>
+      <div class="panes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="hero-copy">
+        <h1 id="hero-title"><span class="word"><span>Building</span></span> <span class="word"><span>what</span></span> <span class="word"><span>comes</span></span> <span class="word"><span>next.</span></span></h1>
+        <div class="hero-foot">
+          <p>Oriel is software that lets a building respond to the people inside it. It guides light, heat and air by who is there, not by a timer, for the teams who run offices, campuses and public buildings.</p>
+          <div class="actions">
+            <a class="button button-light" href="#platform">Explore Our Platform</a>
+            <a class="text-link" href="#problem">Discover What We Do</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02:10, night -->
+    <section class="problem" id="problem" data-hour="26.17" data-tone="night" aria-labelledby="problem-title">
+      <h2 id="problem-title" data-words>The lights are on. Nobody’s in.</h2>
+      <div class="problem-body">
+        <div class="problem-copy">
+          <p class="lede">Walk through any business district after hours. Floor after floor is lit, cooled and ventilated for people who went home.</p>
+          <p>It isn’t carelessness. Many buildings follow a schedule that somebody typed in years ago, and the schedule cannot see an empty room.</p>
+          <p>So energy goes where people aren’t, while the full meeting room down the hall runs short of air. The building is working hard. It just doesn’t know who for.</p>
+        </div>
+        <figure class="problem-photo" data-clip><img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&amp;fit=crop&amp;q=68&amp;rect=0,2380,6000,1500&amp;ar=2:1&amp;w=1080" srcset="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&amp;fit=crop&amp;q=68&amp;rect=0,2380,6000,1500&amp;ar=2:1&amp;w=640 640w, https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&amp;fit=crop&amp;q=68&amp;rect=0,2380,6000,1500&amp;ar=2:1&amp;w=1080 1080w, https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&amp;fit=crop&amp;q=68&amp;rect=0,2380,6000,1500&amp;ar=2:1&amp;w=1600 1600w, https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&amp;fit=crop&amp;q=68&amp;rect=0,2380,6000,1500&amp;ar=2:1&amp;w=2400 2400w" sizes="(min-width: 900px) 75vw, 100vw" width="1600" height="780" alt="Rows of apartment and office windows at night, many still lit" loading="lazy" decoding="async"></figure>
+      </div>
+    </section>
+
+    <!-- 06:20, dawn -->
+    <section class="vision" id="vision" data-hour="30.33" data-tone="dawn" aria-labelledby="vision-title">
+      <h2 id="vision-title" data-words>A building should know when it’s needed, and rest when it isn’t.</h2>
+      <div class="vision-body">
+        <figure class="vision-photo" data-clip><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&amp;fit=crop&amp;q=68&amp;ar=5:4&amp;w=1080" srcset="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&amp;fit=crop&amp;q=68&amp;ar=5:4&amp;w=640 640w, https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&amp;fit=crop&amp;q=68&amp;ar=5:4&amp;w=1080 1080w, https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&amp;fit=crop&amp;q=68&amp;ar=5:4&amp;w=1600 1600w, https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&amp;fit=crop&amp;q=68&amp;ar=5:4&amp;w=2400 2400w" sizes="(min-width: 900px) 58vw, 100vw" width="1500" height="1200" alt="Early sun crossing the floor of an empty meeting room with full-height windows" loading="lazy" decoding="async"></figure>
+        <div class="vision-copy">
+          <h3>Why we started</h3>
+          <p>We kept meeting building teams with good instincts and bad tools. They knew which floor sat empty on Fridays. The controls gave them no simple way to act on it.</p>
+          <h3>Our mission</h3>
+          <p>Give every building a sense of its own people, and give the team who runs it a plain way to say what should happen.</p>
+          <h3>Our long view</h3>
+          <p>Cities where a lit window means someone is there. Where comfort and restraint are the same setting.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09:00, day -->
+    <section class="platform" id="platform" data-hour="33" data-tone="day" aria-labelledby="platform-title">
+      <div class="platform-head">
+        <h2 id="platform-title" data-words>One building. One ordinary day.</h2>
+        <p>Drag through the hours, then switch between a timer and Oriel. The people are the same. Watch what the building does about them.</p>
+      </div>
+
+      <div class="sim" id="day" role="group" aria-label="Interactive simulation of a building over one day">
+        <div class="sim-top">
+          <div class="modes" role="group" aria-label="How the building is run">
+            <button type="button" data-mode="timer" aria-pressed="false">On a timer</button>
+            <button type="button" data-mode="oriel" aria-pressed="true">With Oriel</button>
+          </div>
+          <p class="sim-story"></p>
+        </div>
+        <div class="sim-sky">
+          <div class="sim-building" aria-hidden="true"></div>
+          <noscript><p class="sim-noscript">The day simulation needs JavaScript. In short: a timer lights every room from 06:00 to 21:00, and Oriel lights the rooms people are in.</p></noscript>
+        </div>
+        <div class="sim-controls">
+          <button class="sim-play" type="button" aria-label="Play the day">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path class="i-play" d="M5 3v14l12-7z"/><path class="i-pause" d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>
+          </button>
+          <output class="sim-time" for="sim-range">10:20</output>
+          <div class="sim-slider">
+            <input id="sim-range" type="range" min="0" max="1439" step="10" value="620" aria-label="Time of day">
+            <div class="sim-scale" aria-hidden="true"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div>
+          </div>
+        </div>
+        <dl class="sim-read">
+          <div><dt>Rooms in use</dt><dd data-read="used">–</dd></div>
+          <div><dt>Rooms lit</dt><dd data-read="lit">–</dd></div>
+          <div><dt>Lit for nobody</dt><dd data-read="waste">–</dd></div>
+        </dl>
+        <p class="sim-note">An illustrative simulation of an imaginary building. Not customer data or a savings claim.</p>
+      </div>
+
+      <!-- Sense -->
+      <article class="feature sense" aria-labelledby="sense-title">
+        <div class="feature-copy">
+          <p class="product">Oriel Sense</p>
+          <h3 id="sense-title">Knows a room is in use. Never who’s using it.</h3>
+          <p>Small ceiling sensors notice presence, warmth and air quality. There are no cameras and no names, so there is nothing personal to leak. Pick a room on the plan to see what Oriel sees.</p>
+          <a class="text-link" href="#day" data-sim="760">See the building at lunchtime</a>
+        </div>
+        <div class="plan-wrap">
+          <div class="plan" role="group" aria-label="Floor plan, level 4">
+            <button type="button" class="r-studio on" aria-pressed="true" data-info="In use|Light follows the desks by the window. Air is steady.">Studio</button>
+            <button type="button" class="r-quiet on" aria-pressed="false" data-info="In use|Light is low and warm. Airflow is turned down to keep noise away.">Quiet room</button>
+            <button type="button" class="r-hall" aria-pressed="false" data-info="Empty|Lights wait at a glow and rise when somebody walks in.">Hall</button>
+            <button type="button" class="r-meet on" aria-pressed="false" data-info="In use, filling up|Fresh air increases before the room feels stuffy.">Meeting</button>
+            <button type="button" class="r-small" aria-pressed="false" data-info="Empty, booked at 14:00|Dark for now. Cooling starts shortly before the booking.">Small meeting</button>
+            <button type="button" class="r-kitchen" aria-pressed="false" data-info="Empty|Lights off. Ventilation clears the last of lunch, then stops.">Kitchen</button>
+          </div>
+          <p class="plan-read" aria-live="polite"><strong>Studio</strong> <span class="plan-state">In use</span> <span class="plan-text">Light follows the desks by the window. Air is steady.</span></p>
+        </div>
+      </article>
+
+      <!-- Balance -->
+      <article class="feature balance" aria-labelledby="balance-title">
+        <figure class="balance-photo" data-drift><img src="https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&amp;fit=crop&amp;q=68&amp;ar=16:10&amp;w=1080" srcset="https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&amp;fit=crop&amp;q=68&amp;ar=16:10&amp;w=640 640w, https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&amp;fit=crop&amp;q=68&amp;ar=16:10&amp;w=1080 1080w, https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&amp;fit=crop&amp;q=68&amp;ar=16:10&amp;w=1600 1600w, https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&amp;fit=crop&amp;q=68&amp;ar=16:10&amp;w=2400 2400w" sizes="100vw" width="2400" height="1500" alt="A timber meeting table beside a wide window in afternoon light" loading="lazy" decoding="async"></figure>
+        <div class="balance-panel">
+          <p class="product">Oriel Balance</p>
+          <h3 id="balance-title">Light, heat and air, finally in step.</h3>
+          <p>Sun on the west side means less heating there and lower blinds. Balance treats the systems as one, so they stop working against each other.</p>
+          <svg class="curves" viewBox="0 0 400 190" role="img" aria-label="Illustrative chart of one room over a day. Light falls as daylight rises, heat leads the first arrivals, and air follows the number of people.">
+            <g class="curve-grid"><path d="M0 160H400M100 10V160M200 10V160M300 10V160"/></g>
+            <path class="curve c-heat" pathLength="1" d="M0 146C50 146 66 142 92 84S130 74 158 112 240 136 280 128 340 146 400 146"/>
+            <path class="curve c-air" pathLength="1" d="M0 154C80 154 110 150 140 76S186 60 204 104 240 66 262 58 310 148 400 154"/>
+            <path class="curve c-light" pathLength="1" d="M0 156C70 156 88 152 112 52S150 118 200 126 262 90 292 34 330 154 400 156"/>
+            <g class="curve-axis"><text x="0" y="182">00</text><text x="100" y="182" text-anchor="middle">06</text><text x="200" y="182" text-anchor="middle">12</text><text x="300" y="182" text-anchor="middle">18</text><text x="400" y="182" text-anchor="end">24</text></g>
+          </svg>
+          <ul class="curve-key"><li class="k-light">Light</li><li class="k-heat">Heat</li><li class="k-air">Air</li></ul>
+          <a class="text-link" href="#day" data-sim="1120">See the building at day’s end</a>
+        </div>
+      </article>
+
+      <!-- Ask -->
+      <article class="feature ask" aria-labelledby="ask-title">
+        <div class="feature-copy">
+          <p class="product">Oriel Ask</p>
+          <h3 id="ask-title">Say it the way you’d say it to a colleague.</h3>
+          <p>No control-room screens to learn. Write what you need, read the plan that comes back, and approve it. Try one.</p>
+          <a class="text-link" href="#step-approve">See how approval works</a>
+        </div>
+        <div class="ask-ui">
+          <div class="ask-choices" role="group" aria-label="Example requests">
+            <button type="button" data-ask="0" aria-pressed="true">Late event</button>
+            <button type="button" data-ask="1" aria-pressed="false">Quiet Friday</button>
+            <button type="button" data-ask="2" aria-pressed="false">Stuffy room</button>
+          </div>
+          <div class="ask-live" aria-live="polite">
+            <p class="ask-said">“We have guests on level 4 until nine tonight. Keep it comfortable.”</p>
+            <p class="ask-lead">Oriel’s plan</p>
+            <ol class="ask-plan">
+              <li><span>17:30</span> Hold level 4 at its daytime temperature</li>
+              <li><span>18:00</span> Let the other floors wind down as usual</li>
+              <li><span>21:15</span> Dim level 4 once the last guests leave</li>
+            </ol>
+          </div>
+          <div class="ask-foot">
+            <button class="button button-ink ask-approve" type="button">Approve plan</button>
+            <p class="ask-status" role="status">Nothing changes until you approve.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Record -->
+      <article class="feature record" aria-labelledby="record-title">
+        <figure class="record-photo" data-clip><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&amp;fit=crop&amp;q=68&amp;ar=4:5&amp;crop=focalpoint&amp;fp-x=.6&amp;fp-y=.5&amp;w=1080" srcset="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&amp;fit=crop&amp;q=68&amp;ar=4:5&amp;crop=focalpoint&amp;fp-x=.6&amp;fp-y=.5&amp;w=640 640w, https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&amp;fit=crop&amp;q=68&amp;ar=4:5&amp;crop=focalpoint&amp;fp-x=.6&amp;fp-y=.5&amp;w=1080 1080w, https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&amp;fit=crop&amp;q=68&amp;ar=4:5&amp;crop=focalpoint&amp;fp-x=.6&amp;fp-y=.5&amp;w=1600 1600w, https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&amp;fit=crop&amp;q=68&amp;ar=4:5&amp;crop=focalpoint&amp;fp-x=.6&amp;fp-y=.5&amp;w=2400 2400w" sizes="(min-width: 900px) 36vw, 80vw" width="960" height="1200" alt="A quiet lounge with pale chairs, a long-armed lamp and daylight from tall windows" loading="lazy" decoding="async"></figure>
+        <div class="record-main">
+          <p class="product">Oriel Record</p>
+          <h3 id="record-title">Every decision, with its reason.</h3>
+          <p>When someone asks why the third floor was cool on Tuesday, you have an answer in one line. Record keeps the whole day in words anyone can read.</p>
+          <table>
+            <caption>Example entries from one day</caption>
+            <thead><tr><th scope="col">Time</th><th scope="col">What changed</th><th scope="col">Why</th></tr></thead>
+            <tbody>
+              <tr><td>07:40</td><td>Warmed level 2 early</td><td>First people arrived ahead of the usual time</td></tr>
+              <tr><td>11:15</td><td>Raised fresh air, Meeting</td><td>The room filled past its normal number</td></tr>
+              <tr><td>13:05</td><td>Dimmed levels 3 to 5</td><td>Most of the floor went to lunch</td></tr>
+              <tr><td>18:50</td><td>Kept level 4 running</td><td>You approved a late event</td></tr>
+            </tbody>
+          </table>
+          <a class="text-link" href="#why-explains">Why we insist on a record</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- 11:30, midday -->
+    <section class="how" id="how" data-hour="35.5" data-tone="noon" aria-labelledby="how-title">
+      <h2 id="how-title" data-words>Four steps, and nothing torn out.</h2>
+      <div class="how-body">
+        <div class="how-figure" data-step="1" aria-hidden="true">
+          <svg viewBox="0 0 520 480">
+            <g class="lit"><rect x="66" y="66" width="150" height="86"/><rect x="298" y="162" width="156" height="86"/><rect x="66" y="258" width="96" height="86"/><rect x="298" y="354" width="156" height="86"/></g>
+            <g class="frame"><path d="M60 60H460V444H60zM60 156H460M60 252H460M60 348H460M222 60V444M292 60V444M168 252V348M20 444H500M44 60H476"/><path d="M222 444l70-24v-24l-70-24v-24l70-24v-24l-70-24v-24l70-24v-24l-70-24v-24l70-24v-24"/></g>
+            <g class="ducts"><path pathLength="1" d="M257 30V76H80M257 76H440"/><path pathLength="1" d="M257 76V172H80M257 172H440"/><path pathLength="1" d="M257 172V268H80M257 268H440"/><path pathLength="1" d="M257 268V364H80M257 364H440"/><rect x="232" y="22" width="50" height="38"/></g>
+            <g class="people"><path d="M104 150v-22a9 9 0 0 1 18 0v22zM150 150v-22a9 9 0 0 1 18 0v22zM340 246v-22a9 9 0 0 1 18 0v22zM384 246v-22a9 9 0 0 1 18 0v22zM420 246v-22a9 9 0 0 1 18 0v22zM106 342v-22a9 9 0 0 1 18 0v22zM336 438v-22a9 9 0 0 1 18 0v22zM400 438v-22a9 9 0 0 1 18 0v22z"/><circle cx="113" cy="108" r="7"/><circle cx="159" cy="108" r="7"/><circle cx="349" cy="204" r="7"/><circle cx="393" cy="204" r="7"/><circle cx="429" cy="204" r="7"/><circle cx="115" cy="300" r="7"/><circle cx="345" cy="396" r="7"/><circle cx="409" cy="396" r="7"/></g>
+            <g class="ticks"><path pathLength="1" d="M186 82l7 8 14-17"/><path pathLength="1" d="M424 178l7 8 14-17"/><path pathLength="1" d="M134 274l7 8 14-17"/><path pathLength="1" d="M424 370l7 8 14-17"/></g>
+          </svg>
+        </div>
+        <ol class="steps">
+          <li data-step="1"><span class="step-no">01</span><h3>Connect</h3><p>Oriel plugs into the lighting, heating and ventilation controls you already have. Sensors go up where the building can’t yet see.</p></li>
+          <li data-step="2"><span class="step-no">02</span><h3>Listen</h3><p>For the first weeks it changes nothing. It learns which rooms fill, which stay empty and how long the building takes to warm.</p></li>
+          <li data-step="3" id="step-approve"><span class="step-no">03</span><h3>Approve</h3><p>Oriel suggests its first changes in plain sentences. You accept, edit or refuse each one. You choose when it may act on its own.</p></li>
+          <li data-step="4"><span class="step-no">04</span><h3>Adapt</h3><p>A team moves, a floor closes, summer arrives. The building keeps up, and Record shows you how.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 15:40, low sun -->
+    <section class="approach" id="approach" data-hour="39.67" data-tone="sun" aria-labelledby="approach-title">
+      <div class="approach-head">
+        <h2 id="approach-title" data-words>What we chose, and what we turned down.</h2>
+        <figure data-clip><img src="https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&amp;fit=crop&amp;q=68&amp;ar=4:3&amp;w=1080" srcset="https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&amp;fit=crop&amp;q=68&amp;ar=4:3&amp;w=640 640w, https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&amp;fit=crop&amp;q=68&amp;ar=4:3&amp;w=1080 1080w, https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&amp;fit=crop&amp;q=68&amp;ar=4:3&amp;w=1600 1600w, https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&amp;fit=crop&amp;q=68&amp;ar=4:3&amp;w=2400 2400w" sizes="(min-width: 900px) 34vw, 100vw" width="1200" height="900" alt="Colleagues talking around a shared table in a timber-lined room" loading="lazy" decoding="async"></figure>
+      </div>
+      <dl class="choices">
+        <div><dt>Presence, not identity</dt><dd>We turned down cameras, badges and anything that records who sat where.</dd></div>
+        <div><dt>Your building, as it is</dt><dd>We turned down replacing equipment that still works. Oriel fits around it, one floor or all of them.</dd></div>
+        <div><dt>People keep the last word</dt><dd>We turned down silent automation. Oriel suggests first, and acts alone only where you allow it.</dd></div>
+        <div id="why-explains"><dt>It explains itself</dt><dd>We turned down the black box. If a decision can’t be put in one clear sentence, Oriel doesn’t make it.</dd></div>
+        <div><dt>Calm when things go wrong</dt><dd>We turned down total dependence. If Oriel goes offline, your building returns to its own schedule.</dd></div>
+      </dl>
+    </section>
+
+    <!-- 18:10, golden hour -->
+    <section class="future" id="future" data-hour="42.17" data-tone="gold" aria-labelledby="future-title">
+      <div class="future-stage">
+        <div class="future-photo"><img src="https://images.unsplash.com/photo-1431576901776-e539bd916ba2?auto=format&amp;fit=crop&amp;q=68&amp;w=1080" srcset="https://images.unsplash.com/photo-1431576901776-e539bd916ba2?auto=format&amp;fit=crop&amp;q=68&amp;w=640 640w, https://images.unsplash.com/photo-1431576901776-e539bd916ba2?auto=format&amp;fit=crop&amp;q=68&amp;w=1080 1080w, https://images.unsplash.com/photo-1431576901776-e539bd916ba2?auto=format&amp;fit=crop&amp;q=68&amp;w=1600 1600w, https://images.unsplash.com/photo-1431576901776-e539bd916ba2?auto=format&amp;fit=crop&amp;q=68&amp;w=2400 2400w" sizes="100vw" width="2400" height="1600" alt="Looking straight up between two towers whose glass has turned amber in low sun" loading="lazy" decoding="async"></div>
+        <div class="future-copy">
+          <h2 id="future-title">We’re not waiting for the future. We’re building it.</h2>
+          <p>First, single floors that respond. Then whole buildings. Then streets of them, sharing what they learn and asking less of the city around them. Most of that future is already standing. It needs to be woken up.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 19:40, dusk again -->
+    <section class="start" id="start" data-hour="43.67" data-tone="night" aria-labelledby="start-title">
+      <div class="start-main">
+        <h2 id="start-title" data-words>Ready to experience what’s next?</h2>
+        <div class="start-side">
+          <p>Tell us about a building you know well: one that’s too cold on Mondays, or bright all night for no one.</p>
+          <a class="button button-sun" href="mailto:info@compassdigital.space?subject=Oriel%20concept">Start a conversation</a>
+          <p class="small">Oriel is a portfolio concept. Your email reaches Compass Digital, the studio that created it.</p>
+        </div>
+      </div>
+      <ul class="routes">
+        <li><a href="#day" data-sim="510"><span>Explore the product</span><small>Run a day in the building</small></a></li>
+        <li><a href="#how"><span>See how it fits</span><small>Four steps, from connect to adapt</small></a></li>
+        <li><a href="mailto:info@compassdigital.space?subject=Oriel%20concept%3A%20opportunity"><span>Discuss an opportunity</span><small>Email the studio</small></a></li>
+        <li><a href="#vision"><span>Join the journey</span><small>Read what we’re working towards</small></a></li>
+      </ul>
+      <figure class="start-photo" data-drift><img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&amp;fit=crop&amp;q=68&amp;ar=2:1&amp;crop=bottom&amp;w=1080" srcset="https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&amp;fit=crop&amp;q=68&amp;ar=2:1&amp;crop=bottom&amp;w=640 640w, https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&amp;fit=crop&amp;q=68&amp;ar=2:1&amp;crop=bottom&amp;w=1080 1080w, https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&amp;fit=crop&amp;q=68&amp;ar=2:1&amp;crop=bottom&amp;w=1600 1600w, https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&amp;fit=crop&amp;q=68&amp;ar=2:1&amp;crop=bottom&amp;w=2400 2400w" sizes="100vw" width="2400" height="1100" alt="City lights stretching to the horizon after sunset" loading="lazy" decoding="async"></figure>
+    </section>
+  </main>
+
+  <footer class="footer" data-hour="46" data-tone="night">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <p class="footer-line">Software that lets a building respond to the people inside it.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Company</h2>
+        <a href="#problem">Why we exist</a>
+        <a href="#vision">Vision</a>
+        <a href="#approach">Approach</a>
+        <a href="#future">Future</a>
+      </nav>
+      <nav aria-label="Platform">
+        <h2>Platform</h2>
+        <a href="#sense-title">Oriel Sense</a>
+        <a href="#balance-title">Oriel Balance</a>
+        <a href="#ask-title">Oriel Ask</a>
+        <a href="#record-title">Oriel Record</a>
+      </nav>
+      <div>
+        <h2>Contact</h2>
+        <a href="mailto:info@compassdigital.space">info@compassdigital.space</a>
+        <a href="https://compassdigital.space" rel="noopener">compassdigital.space</a>
+      </div>
+    </div>
+    <div class="footer-mark" aria-hidden="true">
+      <svg viewBox="0 0 40 20"><path d="M1 4h9l6 12h8l6-12h9"/></svg><span>Oriel</span>
+    </div>
+    <div class="footer-end">
+      <p>© 2026 Compass Digital. Oriel is a fictional company created as a portfolio concept.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
